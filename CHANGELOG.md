@@ -50,7 +50,7 @@ All notable changes to this project will be documented in this file.
   - Modern web development uses CSS media queries for responsive layouts
 - WURFL database tables (safe to remove after migration)
 - Legacy extension settings in TYPO3 backend
-- The `CLAUDE.md` files (symlinks to `AGENTS.md`) are no longer in the repository or the release archive. `AGENTS.md` is the only agent instruction file.
+- The `CLAUDE.md` files (symlinks to `AGENTS.md`) are no longer in the repository or the release archive. `AGENTS.md` replaces them.
 
 ### Fixed
 - Improved device detection accuracy using Matomo DeviceDetector
