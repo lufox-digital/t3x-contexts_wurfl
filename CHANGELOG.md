@@ -23,6 +23,7 @@ All notable changes to this project will be documented in this file.
 - CI/CD integration with GitHub Actions
 - Full documentation in reStructuredText format
 - Migration guide from legacy WURFL extension
+- Works with the contexts extension 4.x and 5.x (`composer.json` and `ext_emconf.php`)
 
 ### Changed
 - **Breaking**: Complete architectural rewrite from WURFL to Matomo DeviceDetector
