@@ -86,7 +86,7 @@ Build/                  # phpunit/phpstan/rector configs, Scripts/
 
 ## Dependencies
 
-- `netresearch/contexts` `^4.0` (4.x from TER, `ext_emconf.php`) — base contexts extension (`AbstractContext`)
+- `netresearch/contexts` `^4.0 || ^5.0` (4.x or 5.x from TER, `ext_emconf.php`) — base contexts extension (`AbstractContext`)
 - `matomo/device-detector` `^6.0` — user agent parsing (regex-based, no database)
 
 ## Key Concepts
