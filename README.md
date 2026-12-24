@@ -131,6 +131,8 @@ What the extension does with request data, where its detection data comes from, 
 
 This extension is licensed under the [GNU Affero General Public License v3.0](LICENSE).
 
+The Lufox icon at `Resources/Public/Icons/Extension.svg` is distributed under the license of the extension, AGPL-3.0-or-later. Lufox and its logo are trademarks of Lufox Digital GmbH; the license grants no trademark rights.
+
 ## Credits
 
 Developed and maintained by [Lufox Digital GmbH](https://www.lufox.de/).
